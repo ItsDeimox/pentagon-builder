@@ -1,0 +1,71 @@
+{
+	"ativadores": [
+		{
+			"filtro": "jogador",
+			"id": "a2",
+			"modo": {
+				"atraso": 1.0,
+				"intervalo": 1.0,
+				"tipo": "instantaneo",
+				"vezes": 3
+			},
+			"pos": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"preset": "area",
+			"recarga": 0.0,
+			"tamanho": [
+				2,
+				2,
+				2
+			],
+			"uma_vez": false
+		}
+	],
+	"blocos": [
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b1",
+			"material": "perigo",
+			"max": [
+				1.0,
+				0.0,
+				1.0
+			],
+			"min": [
+				-1.0,
+				-0.25,
+				-1.0
+			]
+		}
+	],
+	"ligacoes": [
+		{
+			"acao": "alternar",
+			"atraso": 0.0,
+			"de": "a2",
+			"evento": "ao_ativar",
+			"id": "l4",
+			"para": "o3"
+		}
+	],
+	"nome": "Armadilha: piso que some",
+	"ouvintes": [
+		{
+			"alvo": "b1",
+			"id": "o3",
+			"params": {
+				"visivel_inicio": true
+			},
+			"pos": [
+				0.0,
+				0.0,
+				0.0
+			],
+			"preset": "mostrar_esconder"
+		}
+	]
+}

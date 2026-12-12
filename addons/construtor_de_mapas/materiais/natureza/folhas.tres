@@ -1,0 +1,42 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_44rne"]
+noise_type = 2
+seed = 6002
+frequency = 0.06
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_teytj"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_44rne")
+seamless = true
+as_normal_map = true
+bump_strength = 4.0
+
+[sub_resource type="Gradient" id="Gradient_rqfgs"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ihxm8"]
+noise_type = 2
+seed = 7802
+frequency = 0.078
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_7d5xc"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_ihxm8")
+color_ramp = SubResource("Gradient_rqfgs")
+seamless = true
+
+[resource]
+resource_name = "Folhas"
+albedo_color = Color(0.24313726, 0.41960785, 0.18039216, 1)
+roughness = 0.85
+roughness_texture = SubResource("NoiseTexture2D_7d5xc")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_teytj")
+uv1_scale = Vector3(0.8, 0.8, 0.8)
+uv1_triplanar = true
+uv1_world_triplanar = true

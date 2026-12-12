@@ -1,0 +1,84 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vb815"]
+albedo_color = Color(0.23137255, 0.24705882, 0.27058825, 1)
+metallic = 0.6
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_vwvc5"]
+material = SubResource("StandardMaterial3D_vb815")
+size = Vector3(1, 0.06, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_om5jp"]
+material = SubResource("StandardMaterial3D_vb815")
+size = Vector3(1, 0.06, 0.05)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_40314"]
+material = SubResource("StandardMaterial3D_vb815")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 1.5
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_apb6r"]
+material = SubResource("StandardMaterial3D_vb815")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 1.5
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_3w55o"]
+material = SubResource("StandardMaterial3D_vb815")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 1.5
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_20x5i"]
+material = SubResource("StandardMaterial3D_vb815")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 1.5
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_nurv2"]
+material = SubResource("StandardMaterial3D_vb815")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 1.5
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_trqpp"]
+material = SubResource("StandardMaterial3D_vb815")
+top_radius = 0.025
+bottom_radius = 0.025
+height = 1.5
+
+[node name="MuroPortao" type="Node3D" unique_id=618150411]
+
+[node name="Base" type="MeshInstance3D" parent="." unique_id=489134151]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0.2, 0)
+mesh = SubResource("BoxMesh_vwvc5")
+
+[node name="Topo" type="MeshInstance3D" parent="." unique_id=1429746768]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 1.5, 0)
+mesh = SubResource("BoxMesh_om5jp")
+
+[node name="Barra0" type="MeshInstance3D" parent="." unique_id=461482200]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08, 0.9, 0)
+mesh = SubResource("CylinderMesh_40314")
+
+[node name="Barra1" type="MeshInstance3D" parent="." unique_id=2011923193]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.9, 0)
+mesh = SubResource("CylinderMesh_apb6r")
+
+[node name="Barra2" type="MeshInstance3D" parent="." unique_id=537028915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.9, 0)
+mesh = SubResource("CylinderMesh_3w55o")
+
+[node name="Barra3" type="MeshInstance3D" parent="." unique_id=511547936]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.59, 0.9, 0)
+mesh = SubResource("CylinderMesh_20x5i")
+
+[node name="Barra4" type="MeshInstance3D" parent="." unique_id=515564020]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.76, 0.9, 0)
+mesh = SubResource("CylinderMesh_nurv2")
+
+[node name="Barra5" type="MeshInstance3D" parent="." unique_id=530206170]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.93, 0.9, 0)
+mesh = SubResource("CylinderMesh_trqpp")

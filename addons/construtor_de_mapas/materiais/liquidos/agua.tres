@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://addons/construtor_de_mapas/materiais/liquido.gdshader" id="1_b0xfb"]
+
+[resource]
+resource_name = "Água"
+render_priority = 0
+shader = ExtResource("1_b0xfb")
+shader_parameter/cor = Color(0.18039216, 0.81960785, 0.8, 1)
+shader_parameter/cor_fundo = Color(0.047058824, 0.23921569, 0.36078432, 1)
+shader_parameter/escala = null
+shader_parameter/velocidade = 0.35
+shader_parameter/relevo = 0.6
+shader_parameter/rugosidade = 0.05
+shader_parameter/emissivo = null

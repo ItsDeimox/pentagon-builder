@@ -1,0 +1,23 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5sr8h"]
+albedo_color = Color(0.43137255, 0.32156864, 0.21176471, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_bkt2l"]
+material = SubResource("StandardMaterial3D_5sr8h")
+size = Vector3(0.14, 1.15, 0.14)
+
+[sub_resource type="BoxMesh" id="BoxMesh_em28h"]
+material = SubResource("StandardMaterial3D_5sr8h")
+size = Vector3(0.18, 0.06, 0.18)
+
+[node name="CercaPoste" type="Node3D" unique_id=2144076299]
+
+[node name="Poste" type="MeshInstance3D" parent="." unique_id=873775567]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.575, 0)
+mesh = SubResource("BoxMesh_bkt2l")
+
+[node name="Ponta" type="MeshInstance3D" parent="." unique_id=1117922939]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.18, 0)
+mesh = SubResource("BoxMesh_em28h")

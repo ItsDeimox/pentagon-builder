@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "construtor-de-mapas": {
+      "command": "python",
+      "args": ["/caminho/do/projeto/mcp/servidor.py"],
+      "env": { "CM_PROJETO": "/caminho/do/projeto", "CM_GODOT": "/caminho/do/godot" }
+    }
+  }
+}

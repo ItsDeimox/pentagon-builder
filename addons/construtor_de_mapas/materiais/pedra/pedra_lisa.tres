@@ -1,0 +1,40 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_3jgne"]
+seed = 2001
+frequency = 0.02
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_6p1a6"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_3jgne")
+seamless = true
+as_normal_map = true
+bump_strength = 2.5
+
+[sub_resource type="Gradient" id="Gradient_k35fc"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_xdv41"]
+seed = 2601
+frequency = 0.026
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_8xjju"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_xdv41")
+color_ramp = SubResource("Gradient_k35fc")
+seamless = true
+
+[resource]
+resource_name = "Pedra lisa"
+albedo_color = Color(0.5411765, 0.5294118, 0.5803922, 1)
+roughness = 0.75
+roughness_texture = SubResource("NoiseTexture2D_8xjju")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_6p1a6")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+uv1_world_triplanar = true

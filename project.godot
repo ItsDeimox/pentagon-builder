@@ -1,0 +1,39 @@
+config_version=5
+
+[application]
+
+config/name="Pentagon Builder"
+config/version="0.1.2"
+run/main_scene="res://addons/construtor_de_mapas/app/app.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+config/icon="res://icon.svg"
+config/windows_native_icon="res://marca/icone.ico"
+config/use_custom_user_dir=true
+config/custom_user_dir_name="Pentagon Builder"
+boot_splash/bg_color=Color(0.105, 0.125, 0.161, 1)
+boot_splash/image="res://marca/splash.png"
+boot_splash/stretch_mode=1
+boot_splash/use_filter=true
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/per_pixel_transparency/allowed=true
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/construtor_de_mapas/plugin.cfg")
+
+[input]
+
+interagir={
+"deadzone": 0.2,
+"events": [Object(InputEventKey,"resource_local_to_scene":false,"resource_name":"","device":-1,"window_id":0,"alt_pressed":false,"shift_pressed":false,"ctrl_pressed":false,"meta_pressed":false,"pressed":false,"keycode":0,"physical_keycode":69,"key_label":0,"unicode":101,"location":0,"echo":false,"script":null)
+]
+}
+
+[rendering]
+
+shader_compiler/shader_cache/enabled=true
+rendering_device/pipeline_cache/enable=true

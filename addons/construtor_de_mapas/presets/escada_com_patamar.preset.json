@@ -1,0 +1,37 @@
+{
+	"blocos": [
+		{
+			"forma": "escada",
+			"giro": 0,
+			"id": "b1",
+			"material": "cinza",
+			"max": [
+				1.0,
+				2.0,
+				0.0
+			],
+			"min": [
+				-1.0,
+				0.0,
+				-3.0
+			]
+		},
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b2",
+			"material": "cinza",
+			"max": [
+				1.0,
+				2.0,
+				2.0
+			],
+			"min": [
+				-1.0,
+				0.0,
+				0.0
+			]
+		}
+	],
+	"nome": "Escada com patamar"
+}

@@ -1,0 +1,40 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_bb5ga"]
+seed = 3001
+frequency = 0.03
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_5x76m"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_bb5ga")
+seamless = true
+as_normal_map = true
+bump_strength = 2.5
+
+[sub_resource type="Gradient" id="Gradient_pqoem"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_5jrqe"]
+seed = 3901
+frequency = 0.039
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_5dp6j"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_5jrqe")
+color_ramp = SubResource("Gradient_pqoem")
+seamless = true
+
+[resource]
+resource_name = "Madeira avermelhada"
+albedo_color = Color(0.49411765, 0.23137255, 0.16470589, 1)
+roughness = 0.7
+roughness_texture = SubResource("NoiseTexture2D_5dp6j")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_5x76m")
+uv1_scale = Vector3(0.096, 0.8, 0.8)
+uv1_triplanar = true
+uv1_world_triplanar = true

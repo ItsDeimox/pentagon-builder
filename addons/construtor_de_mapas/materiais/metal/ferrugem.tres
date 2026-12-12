@@ -1,0 +1,43 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_akstf"]
+noise_type = 2
+seed = 6002
+frequency = 0.06
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_hlsua"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_akstf")
+seamless = true
+as_normal_map = true
+bump_strength = 5.0
+
+[sub_resource type="Gradient" id="Gradient_16rg4"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_t88f5"]
+noise_type = 2
+seed = 7802
+frequency = 0.078
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_hkbvq"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_t88f5")
+color_ramp = SubResource("Gradient_16rg4")
+seamless = true
+
+[resource]
+resource_name = "Ferrugem"
+albedo_color = Color(0.5411765, 0.2901961, 0.16470589, 1)
+metallic = 0.3
+roughness = 0.95
+roughness_texture = SubResource("NoiseTexture2D_hkbvq")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_hlsua")
+uv1_scale = Vector3(0.6, 0.6, 0.6)
+uv1_triplanar = true
+uv1_world_triplanar = true

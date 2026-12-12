@@ -1,0 +1,45 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ycg3h"]
+noise_type = 2
+seed = 2002
+frequency = 0.02
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_j3bml"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_ycg3h")
+seamless = true
+as_normal_map = true
+bump_strength = 4.0
+
+[sub_resource type="Gradient" id="Gradient_basb5"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_e6br7"]
+noise_type = 2
+seed = 2602
+frequency = 0.026
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_8ht26"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_e6br7")
+color_ramp = SubResource("Gradient_basb5")
+seamless = true
+
+[resource]
+resource_name = "Cristal roxo"
+albedo_color = Color(0.627451, 0.4392157, 1, 1)
+roughness = 0.08
+roughness_texture = SubResource("NoiseTexture2D_8ht26")
+emission_enabled = true
+emission = Color(0.627451, 0.4392157, 1, 1)
+emission_energy_multiplier = 1.2
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_j3bml")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+uv1_triplanar = true
+uv1_world_triplanar = true

@@ -1,0 +1,79 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ks24k"]
+albedo_color = Color(0.41960785, 0.2901961, 0.19607843, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_ed1g2"]
+material = SubResource("StandardMaterial3D_ks24k")
+size = Vector3(1, 2.4, 0.12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6cqrm"]
+albedo_color = Color(0.2901961, 0.2, 0.14117648, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_qoqsx"]
+material = SubResource("StandardMaterial3D_6cqrm")
+size = Vector3(0.7, 0.8, 0.14)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ccm0m"]
+material = SubResource("StandardMaterial3D_6cqrm")
+size = Vector3(0.7, 0.8, 0.14)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3yfu1"]
+albedo_color = Color(0.78431374, 0.63529414, 0.2901961, 1)
+metallic = 0.8
+roughness = 0.75
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_soo1b"]
+material = SubResource("StandardMaterial3D_3yfu1")
+top_radius = 0.04
+bottom_radius = 0.04
+height = 0.2
+
+[sub_resource type="Animation" id="Animation_co3x8"]
+length = 0.7
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Dobradica:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.7),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(0, 0, 0), Vector3(0, -1.7453293, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_thbqk"]
+_data = {
+&"abrir": SubResource("Animation_co3x8")
+}
+
+[node name="PortaAnimada" type="Node3D" unique_id=861355810]
+
+[node name="Dobradica" type="Node3D" parent="." unique_id=198893295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.5, 0, 0)
+
+[node name="Folha" type="Node3D" parent="Dobradica" unique_id=528736438]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5, 0, 0)
+
+[node name="Folha" type="MeshInstance3D" parent="Dobradica/Folha" unique_id=1326440916]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
+mesh = SubResource("BoxMesh_ed1g2")
+
+[node name="Almofada1" type="MeshInstance3D" parent="Dobradica/Folha" unique_id=1684297692]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
+mesh = SubResource("BoxMesh_qoqsx")
+
+[node name="Almofada2" type="MeshInstance3D" parent="Dobradica/Folha" unique_id=446945738]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+mesh = SubResource("BoxMesh_ccm0m")
+
+[node name="Macaneta" type="MeshInstance3D" parent="Dobradica/Folha" unique_id=302010772]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.38, 1.1, 0)
+mesh = SubResource("CylinderMesh_soo1b")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1343223541]
+libraries/ = SubResource("AnimationLibrary_thbqk")

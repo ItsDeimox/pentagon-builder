@@ -1,0 +1,40 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ia8mb"]
+seed = 15001
+frequency = 0.15
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_m1h5e"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_ia8mb")
+seamless = true
+as_normal_map = true
+bump_strength = 3.0
+
+[sub_resource type="Gradient" id="Gradient_54ojr"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_i8vx7"]
+seed = 19501
+frequency = 0.195
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_6tr6p"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_i8vx7")
+color_ramp = SubResource("Gradient_54ojr")
+seamless = true
+
+[resource]
+resource_name = "Grama"
+albedo_color = Color(0.30980393, 0.47843137, 0.22745098, 1)
+roughness = 0.95
+roughness_texture = SubResource("NoiseTexture2D_6tr6p")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_m1h5e")
+uv1_scale = Vector3(0.8, 0.8, 0.8)
+uv1_triplanar = true
+uv1_world_triplanar = true

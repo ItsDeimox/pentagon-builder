@@ -1,0 +1,40 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_e18ve"]
+seed = 1501
+frequency = 0.015
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_i6d4f"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_e18ve")
+seamless = true
+as_normal_map = true
+bump_strength = 0.6
+
+[sub_resource type="Gradient" id="Gradient_kitqi"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_mcly2"]
+seed = 1951
+frequency = 0.0195
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_j1bpd"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_mcly2")
+color_ramp = SubResource("Gradient_kitqi")
+seamless = true
+
+[resource]
+resource_name = "Mármore"
+albedo_color = Color(0.9098039, 0.89411765, 0.8627451, 1)
+roughness = 0.22
+roughness_texture = SubResource("NoiseTexture2D_j1bpd")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_i6d4f")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+uv1_triplanar = true
+uv1_world_triplanar = true

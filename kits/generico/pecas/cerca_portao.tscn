@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_huh0v"]
+albedo_color = Color(0.6039216, 0.47058824, 0.32941177, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_iaul1"]
+material = SubResource("StandardMaterial3D_huh0v")
+size = Vector3(1.2, 0.1, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_if0kp"]
+material = SubResource("StandardMaterial3D_huh0v")
+size = Vector3(1.2, 0.1, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_jk3on"]
+material = SubResource("StandardMaterial3D_huh0v")
+size = Vector3(1.3, 0.08, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mklan"]
+material = SubResource("StandardMaterial3D_huh0v")
+size = Vector3(0.1, 1, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mnplo"]
+material = SubResource("StandardMaterial3D_huh0v")
+size = Vector3(0.1, 1, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_23j8d"]
+material = SubResource("StandardMaterial3D_huh0v")
+size = Vector3(0.1, 1, 0.04)
+
+[node name="CercaPortao" type="Node3D" unique_id=1757889150]
+
+[node name="Trave1" type="MeshInstance3D" parent="." unique_id=748907628]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.3, 0)
+mesh = SubResource("BoxMesh_iaul1")
+
+[node name="Trave2" type="MeshInstance3D" parent="." unique_id=1220557928]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.9, 0)
+mesh = SubResource("BoxMesh_if0kp")
+
+[node name="Diagonal" type="MeshInstance3D" parent="." unique_id=987530736]
+transform = Transform3D(0.8960525, -0.44394812, 0, 0.44394812, 0.8960525, 0, 0, 0, 1, 0.6, 0.6, 0.03)
+mesh = SubResource("BoxMesh_jk3on")
+
+[node name="Ripa0" type="MeshInstance3D" parent="." unique_id=1163511023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.55, -0.03)
+mesh = SubResource("BoxMesh_mklan")
+
+[node name="Ripa1" type="MeshInstance3D" parent="." unique_id=95436099]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 0.55, -0.03)
+mesh = SubResource("BoxMesh_mnplo")
+
+[node name="Ripa2" type="MeshInstance3D" parent="." unique_id=567221556]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.1, 0.55, -0.03)
+mesh = SubResource("BoxMesh_23j8d")

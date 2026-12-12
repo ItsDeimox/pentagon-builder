@@ -1,0 +1,34 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0wxe0"]
+albedo_color = Color(0.6039216, 0.44313726, 0.28235295, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_ftwlr"]
+material = SubResource("StandardMaterial3D_0wxe0")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_4owop"]
+albedo_color = Color(0.43137255, 0.30980393, 0.19215687, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_5wfwf"]
+material = SubResource("StandardMaterial3D_4owop")
+size = Vector3(1.02, 0.1, 1.02)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vbel8"]
+material = SubResource("StandardMaterial3D_4owop")
+size = Vector3(1.02, 0.1, 1.02)
+
+[node name="Caixote" type="Node3D" unique_id=258855251]
+
+[node name="Corpo" type="MeshInstance3D" parent="." unique_id=340205722]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+mesh = SubResource("BoxMesh_ftwlr")
+
+[node name="Faixa0_08" type="MeshInstance3D" parent="." unique_id=1074682350]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0)
+mesh = SubResource("BoxMesh_5wfwf")
+
+[node name="Faixa0_92" type="MeshInstance3D" parent="." unique_id=257508477]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.92, 0)
+mesh = SubResource("BoxMesh_vbel8")

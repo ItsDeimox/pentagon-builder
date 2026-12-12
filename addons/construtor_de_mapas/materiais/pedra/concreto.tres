@@ -1,0 +1,40 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_sr7ic"]
+seed = 12001
+frequency = 0.12
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_6xo2n"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_sr7ic")
+seamless = true
+as_normal_map = true
+bump_strength = 1.5
+
+[sub_resource type="Gradient" id="Gradient_qhoa6"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_hu0fo"]
+seed = 15601
+frequency = 0.156
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_j1kys"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_hu0fo")
+color_ramp = SubResource("Gradient_qhoa6")
+seamless = true
+
+[resource]
+resource_name = "Concreto"
+albedo_color = Color(0.6039216, 0.59607846, 0.5764706, 1)
+roughness = 0.95
+roughness_texture = SubResource("NoiseTexture2D_j1kys")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_6xo2n")
+uv1_scale = Vector3(0.6, 0.6, 0.6)
+uv1_triplanar = true
+uv1_world_triplanar = true

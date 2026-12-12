@@ -1,0 +1,42 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_us326"]
+noise_type = 2
+seed = 8002
+frequency = 0.08
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_itlml"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_us326")
+seamless = true
+as_normal_map = true
+bump_strength = 4.0
+
+[sub_resource type="Gradient" id="Gradient_yanu8"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ar4vs"]
+noise_type = 2
+seed = 10402
+frequency = 0.104
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_njrod"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_ar4vs")
+color_ramp = SubResource("Gradient_yanu8")
+seamless = true
+
+[resource]
+resource_name = "Musgo"
+albedo_color = Color(0.2901961, 0.41960785, 0.20392157, 1)
+roughness = 0.98
+roughness_texture = SubResource("NoiseTexture2D_njrod")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_itlml")
+uv1_scale = Vector3(0.7, 0.7, 0.7)
+uv1_triplanar = true
+uv1_world_triplanar = true

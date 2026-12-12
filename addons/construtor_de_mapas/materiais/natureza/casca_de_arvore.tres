@@ -1,0 +1,42 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_2d81n"]
+noise_type = 2
+seed = 3002
+frequency = 0.03
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_ulycy"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_2d81n")
+seamless = true
+as_normal_map = true
+bump_strength = 9.0
+
+[sub_resource type="Gradient" id="Gradient_gvebu"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_56v6s"]
+noise_type = 2
+seed = 3902
+frequency = 0.039
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_p7lif"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_56v6s")
+color_ramp = SubResource("Gradient_gvebu")
+seamless = true
+
+[resource]
+resource_name = "Casca de árvore"
+albedo_color = Color(0.3019608, 0.20784314, 0.14901961, 1)
+roughness = 0.95
+roughness_texture = SubResource("NoiseTexture2D_p7lif")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_ulycy")
+uv1_scale = Vector3(0.24000001, 0.8, 0.8)
+uv1_triplanar = true
+uv1_world_triplanar = true

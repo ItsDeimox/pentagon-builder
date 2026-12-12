@@ -1,0 +1,47 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1sim8"]
+albedo_color = Color(0.4862745, 0.3529412, 0.23529412, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_mo788"]
+material = SubResource("StandardMaterial3D_1sim8")
+size = Vector3(1.6, 0.08, 0.9)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8n5uf"]
+material = SubResource("StandardMaterial3D_1sim8")
+size = Vector3(0.08, 0.72, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_xscgs"]
+material = SubResource("StandardMaterial3D_1sim8")
+size = Vector3(0.08, 0.72, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_8rm3v"]
+material = SubResource("StandardMaterial3D_1sim8")
+size = Vector3(0.08, 0.72, 0.08)
+
+[sub_resource type="BoxMesh" id="BoxMesh_hhxxn"]
+material = SubResource("StandardMaterial3D_1sim8")
+size = Vector3(0.08, 0.72, 0.08)
+
+[node name="Mesa" type="Node3D" unique_id=1629654964]
+
+[node name="Tampo" type="MeshInstance3D" parent="." unique_id=1259750125]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.76, 0)
+mesh = SubResource("BoxMesh_mo788")
+
+[node name="Perna" type="MeshInstance3D" parent="." unique_id=369615002]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.36, -0.35)
+mesh = SubResource("BoxMesh_8n5uf")
+
+[node name="@MeshInstance3D@2" type="MeshInstance3D" parent="." unique_id=1133561285]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 0.36, 0.35)
+mesh = SubResource("BoxMesh_xscgs")
+
+[node name="@MeshInstance3D@3" type="MeshInstance3D" parent="." unique_id=688215632]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.36, -0.35)
+mesh = SubResource("BoxMesh_8rm3v")
+
+[node name="@MeshInstance3D@4" type="MeshInstance3D" parent="." unique_id=1523978488]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.7, 0.36, 0.35)
+mesh = SubResource("BoxMesh_hhxxn")

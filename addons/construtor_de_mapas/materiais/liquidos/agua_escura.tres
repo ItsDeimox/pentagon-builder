@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://addons/construtor_de_mapas/materiais/liquido.gdshader" id="1_ru4xx"]
+
+[resource]
+resource_name = "Água escura"
+render_priority = 0
+shader = ExtResource("1_ru4xx")
+shader_parameter/cor = Color(0.12156863, 0.30980393, 0.47843137, 1)
+shader_parameter/cor_fundo = Color(0.03137255, 0.101960786, 0.18039216, 1)
+shader_parameter/escala = null
+shader_parameter/velocidade = 0.25
+shader_parameter/relevo = 0.5
+shader_parameter/rugosidade = 0.08
+shader_parameter/emissivo = null

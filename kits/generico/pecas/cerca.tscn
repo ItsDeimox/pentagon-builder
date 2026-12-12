@@ -1,0 +1,55 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_p7tpj"]
+albedo_color = Color(0.5411765, 0.41568628, 0.28235295, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_n35fn"]
+material = SubResource("StandardMaterial3D_p7tpj")
+size = Vector3(2, 0.09, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_o0fuf"]
+material = SubResource("StandardMaterial3D_p7tpj")
+size = Vector3(2, 0.09, 0.05)
+
+[sub_resource type="BoxMesh" id="BoxMesh_6jmsc"]
+material = SubResource("StandardMaterial3D_p7tpj")
+size = Vector3(0.12, 1, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_pmwe0"]
+material = SubResource("StandardMaterial3D_p7tpj")
+size = Vector3(0.12, 1, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_36i1r"]
+material = SubResource("StandardMaterial3D_p7tpj")
+size = Vector3(0.12, 1, 0.04)
+
+[sub_resource type="BoxMesh" id="BoxMesh_r1ag3"]
+material = SubResource("StandardMaterial3D_p7tpj")
+size = Vector3(0.12, 1, 0.04)
+
+[node name="Cerca" type="Node3D" unique_id=1251761205]
+
+[node name="Trave1" type="MeshInstance3D" parent="." unique_id=1397845905]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+mesh = SubResource("BoxMesh_n35fn")
+
+[node name="Trave2" type="MeshInstance3D" parent="." unique_id=2080782275]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+mesh = SubResource("BoxMesh_o0fuf")
+
+[node name="Ripa0" type="MeshInstance3D" parent="." unique_id=197085410]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.75, 0.5, 0.045)
+mesh = SubResource("BoxMesh_6jmsc")
+
+[node name="Ripa1" type="MeshInstance3D" parent="." unique_id=445402560]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, 0.5, 0.045)
+mesh = SubResource("BoxMesh_pmwe0")
+
+[node name="Ripa2" type="MeshInstance3D" parent="." unique_id=1525013963]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0.5, 0.045)
+mesh = SubResource("BoxMesh_36i1r")
+
+[node name="Ripa3" type="MeshInstance3D" parent="." unique_id=1933597258]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.75, 0.5, 0.045)
+mesh = SubResource("BoxMesh_r1ag3")

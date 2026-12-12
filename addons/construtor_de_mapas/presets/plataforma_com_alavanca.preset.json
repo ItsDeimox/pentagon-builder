@@ -1,0 +1,91 @@
+{
+	"ativadores": [
+		{
+			"id": "a3",
+			"modo": {
+				"atraso": 1.0,
+				"intervalo": 1.0,
+				"tipo": "instantaneo",
+				"vezes": 3
+			},
+			"normal": [
+				0,
+				1,
+				0
+			],
+			"pos": [
+				1.25,
+				1.2,
+				0.0
+			],
+			"preset": "alavanca",
+			"recarga": 0.3,
+			"uma_vez": false
+		}
+	],
+	"blocos": [
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b1",
+			"material": "destaque",
+			"max": [
+				0.5,
+				0.5,
+				1.5
+			],
+			"min": [
+				-2.5,
+				0.0,
+				-1.5
+			]
+		},
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b2",
+			"material": "escuro",
+			"max": [
+				1.5,
+				1.2,
+				0.25
+			],
+			"min": [
+				1.0,
+				0.0,
+				-0.25
+			]
+		}
+	],
+	"ligacoes": [
+		{
+			"acao": "alternar",
+			"atraso": 0.0,
+			"de": "a3",
+			"evento": "ao_ativar",
+			"id": "l5",
+			"para": "o4"
+		}
+	],
+	"nome": "Plataforma com alavanca",
+	"ouvintes": [
+		{
+			"alvo": "b1",
+			"id": "o4",
+			"params": {
+				"deslocamento": [
+					0,
+					3,
+					0
+				],
+				"duracao": 2.0
+			},
+			"pos": [
+				-1.0,
+				0.5,
+				0.0
+			],
+			"preset": "porta_deslizante"
+		}
+	]
+}

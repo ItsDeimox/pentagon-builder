@@ -1,0 +1,42 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_x7twc"]
+noise_type = 2
+seed = 9002
+frequency = 0.09
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_6ldik"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_x7twc")
+seamless = true
+as_normal_map = true
+bump_strength = 2.0
+
+[sub_resource type="Gradient" id="Gradient_nsfci"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_p5xoe"]
+noise_type = 2
+seed = 11702
+frequency = 0.117
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_xwdaq"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_p5xoe")
+color_ramp = SubResource("Gradient_nsfci")
+seamless = true
+
+[resource]
+resource_name = "Granito"
+albedo_color = Color(0.49019608, 0.47058824, 0.5019608, 1)
+roughness = 0.55
+roughness_texture = SubResource("NoiseTexture2D_xwdaq")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_6ldik")
+uv1_scale = Vector3(0.7, 0.7, 0.7)
+uv1_triplanar = true
+uv1_world_triplanar = true

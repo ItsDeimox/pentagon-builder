@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://addons/construtor_de_mapas/materiais/liquido.gdshader" id="1_1nwny"]
+
+[resource]
+resource_name = "Lodo"
+render_priority = 0
+shader = ExtResource("1_1nwny")
+shader_parameter/cor = Color(0.41960785, 0.47843137, 0.22745098, 1)
+shader_parameter/cor_fundo = Color(0.16862746, 0.2, 0.09411765, 1)
+shader_parameter/escala = 0.8
+shader_parameter/velocidade = 0.06
+shader_parameter/relevo = 0.9
+shader_parameter/rugosidade = 0.5
+shader_parameter/emissivo = null

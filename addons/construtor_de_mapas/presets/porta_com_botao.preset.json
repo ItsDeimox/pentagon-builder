@@ -1,0 +1,123 @@
+{
+	"ativadores": [
+		{
+			"id": "a5",
+			"modo": {
+				"atraso": 1.0,
+				"intervalo": 1.0,
+				"tipo": "instantaneo",
+				"vezes": 3
+			},
+			"normal": [
+				0,
+				0,
+				1
+			],
+			"pos": [
+				2.0,
+				1.2,
+				0.26
+			],
+			"preset": "botao",
+			"recarga": 0.3,
+			"uma_vez": false
+		}
+	],
+	"blocos": [
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b1",
+			"material": "parede",
+			"max": [
+				-1.0,
+				3.0,
+				0.25
+			],
+			"min": [
+				-3.0,
+				0.0,
+				-0.25
+			]
+		},
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b2",
+			"material": "parede",
+			"max": [
+				3.0,
+				3.0,
+				0.25
+			],
+			"min": [
+				1.0,
+				0.0,
+				-0.25
+			]
+		},
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b3",
+			"material": "parede",
+			"max": [
+				1.0,
+				3.0,
+				0.25
+			],
+			"min": [
+				-1.0,
+				2.5,
+				-0.25
+			]
+		},
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b4",
+			"material": "destaque",
+			"max": [
+				1.0,
+				2.5,
+				0.1
+			],
+			"min": [
+				-1.0,
+				0.0,
+				-0.1
+			]
+		}
+	],
+	"ligacoes": [
+		{
+			"acao": "alternar",
+			"atraso": 0.0,
+			"de": "a5",
+			"evento": "ao_ativar",
+			"id": "l7",
+			"para": "o6"
+		}
+	],
+	"nome": "Porta com botão",
+	"ouvintes": [
+		{
+			"alvo": "b4",
+			"id": "o6",
+			"params": {
+				"deslocamento": [
+					0,
+					2.5,
+					0
+				],
+				"duracao": 0.8
+			},
+			"pos": [
+				0.0,
+				2.5,
+				0.0
+			],
+			"preset": "porta_deslizante"
+		}
+	]
+}

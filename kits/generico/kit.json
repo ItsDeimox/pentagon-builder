@@ -1,0 +1,84 @@
+{
+  "id": "generico",
+  "nome": "Genérico",
+  "grade": {"passo": 1.0, "altura_nivel": 3.0},
+  "materiais": {
+    "cinza": "8a8f98",
+    "claro": "c9cdd3",
+    "escuro": "4a4f57",
+    "piso": "7f8a7a",
+    "parede": "9a8f86",
+    "destaque": "5aa9e6",
+    "perigo": "d9774b"
+  },
+  "pastas_modelos": ["modelos"],
+  "bibliotecas": ["bibliotecas/pecas.tres"],
+  "tracos": {
+    "muro": {
+      "nome": "Muro de pedra",
+      "modulo": {"cena": "pecas/muro.tscn", "comprimento": 2.0},
+      "altura": 1.5,
+      "espessura": 0.5,
+      "nos": {"ponta": "pilar", "reto": "", "canto": "pilar", "t": "pilar", "x": "pilar"},
+      "pecas": {"pilar": "pecas/muro_pilar.tscn", "portao": "pecas/muro_portao.tscn"},
+      "aberturas": {
+        "portao": {
+          "nome": "Portão",
+          "largura": 2.6,
+          "lados": "pilar",
+          "pecas": [
+            {"peca": "portao", "pos": [-1.0, 0, 0]},
+            {"peca": "portao", "pos": [1.0, 0, 0], "giro": 180}
+          ],
+          "passavel": true
+        },
+        "passagem": {"nome": "Passagem", "largura": 1.6, "lados": "pilar"}
+      },
+      "abertura_vao": "passagem",
+      "esticar_max": 0.15
+    },
+    "cerca": {
+      "nome": "Cerca de madeira",
+      "modulo": {"cena": "pecas/cerca.tscn", "comprimento": 2.0},
+      "altura": 1.1,
+      "espessura": 0.2,
+      "nos": {"ponta": "poste", "reto": "poste", "canto": "poste", "t": "poste", "x": "poste"},
+      "entre_modulos": "poste",
+      "pecas": {"poste": "pecas/cerca_poste.tscn", "portao": "pecas/cerca_portao.tscn"},
+      "aberturas": {
+        "portao": {
+          "nome": "Porteira",
+          "largura": 1.4,
+          "lados": "poste",
+          "pecas": [{"peca": "portao", "pos": [-0.6, 0, 0]}],
+          "passavel": true
+        },
+        "passagem": {"nome": "Passagem", "largura": 1.4, "lados": "poste"}
+      },
+      "abertura_vao": "passagem",
+      "esticar_max": 0.15
+    },
+    "parede": {
+      "nome": "Parede gray box",
+      "modulo": {"comprimento": 2.0},
+      "altura": 3.0,
+      "espessura": 0.25,
+      "material": "parede",
+      "nos": {"ponta": "", "reto": "", "canto": "", "t": "", "x": ""},
+      "pecas": {"porta": "modelos/porta.tscn"},
+      "aberturas": {
+        "porta": {
+          "nome": "Porta",
+          "largura": 1.2,
+          "altura": 2.4,
+          "pecas": [{"peca": "porta"}],
+          "passavel": true
+        },
+        "passagem": {"nome": "Passagem", "largura": 1.5, "altura": 2.5},
+        "janela": {"nome": "Janela", "largura": 1.2, "altura": 2.2, "peitoril": 1.0}
+      },
+      "abertura_vao": "passagem",
+      "esticar_max": 0.15
+    }
+  }
+}

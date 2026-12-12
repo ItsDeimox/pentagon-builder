@@ -1,0 +1,40 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_5odif"]
+seed = 3001
+frequency = 0.03
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_7wxc6"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_5odif")
+seamless = true
+as_normal_map = true
+bump_strength = 3.0
+
+[sub_resource type="Gradient" id="Gradient_cqi4o"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_hdfev"]
+seed = 3901
+frequency = 0.039
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_ljxqi"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_hdfev")
+color_ramp = SubResource("Gradient_cqi4o")
+seamless = true
+
+[resource]
+resource_name = "Madeira escura"
+albedo_color = Color(0.3529412, 0.22745098, 0.14901961, 1)
+roughness = 0.75
+roughness_texture = SubResource("NoiseTexture2D_ljxqi")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_7wxc6")
+uv1_scale = Vector3(0.096, 0.8, 0.8)
+uv1_triplanar = true
+uv1_world_triplanar = true

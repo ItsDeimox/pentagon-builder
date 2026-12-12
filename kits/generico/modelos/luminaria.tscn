@@ -1,0 +1,49 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5bl54"]
+albedo_color = Color(0.2, 0.21176471, 0.23137255, 1)
+metallic = 0.6
+roughness = 0.75
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ywy4i"]
+material = SubResource("StandardMaterial3D_5bl54")
+top_radius = 0.04
+bottom_radius = 0.04
+height = 1.6
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qifwi"]
+albedo_color = Color(0.2, 0.21176471, 0.23137255, 1)
+metallic = 0.6
+roughness = 0.75
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_8ikwy"]
+material = SubResource("StandardMaterial3D_qifwi")
+top_radius = 0.22
+bottom_radius = 0.22
+height = 0.06
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_23yfj"]
+albedo_color = Color(1, 0.8509804, 0.627451, 1)
+roughness = 0.75
+emission_enabled = true
+emission = Color(1, 0.8509804, 0.627451, 1)
+emission_energy_multiplier = 2.0
+
+[sub_resource type="SphereMesh" id="SphereMesh_27evj"]
+material = SubResource("StandardMaterial3D_23yfj")
+radius = 0.18
+height = 0.36
+
+[node name="Luminaria" type="Node3D" unique_id=826386104]
+
+[node name="Haste" type="MeshInstance3D" parent="." unique_id=692967649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+mesh = SubResource("CylinderMesh_ywy4i")
+
+[node name="Base" type="MeshInstance3D" parent="." unique_id=920291783]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03, 0)
+mesh = SubResource("CylinderMesh_8ikwy")
+
+[node name="Globo" type="MeshInstance3D" parent="." unique_id=994882660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
+mesh = SubResource("SphereMesh_27evj")

@@ -1,0 +1,42 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_do2i3"]
+noise_type = 2
+seed = 1502
+frequency = 0.015
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_ow672"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_do2i3")
+seamless = true
+as_normal_map = true
+bump_strength = 2.0
+
+[sub_resource type="Gradient" id="Gradient_pa18l"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_etjix"]
+noise_type = 2
+seed = 1952
+frequency = 0.0195
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_8p4rs"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_etjix")
+color_ramp = SubResource("Gradient_pa18l")
+seamless = true
+
+[resource]
+resource_name = "Gelo"
+albedo_color = Color(0.7490196, 0.9019608, 0.9490196, 1)
+roughness = 0.08
+roughness_texture = SubResource("NoiseTexture2D_8p4rs")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_ow672")
+uv1_scale = Vector3(0.4, 0.4, 0.4)
+uv1_triplanar = true
+uv1_world_triplanar = true

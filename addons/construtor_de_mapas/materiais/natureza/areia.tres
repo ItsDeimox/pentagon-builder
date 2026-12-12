@@ -1,0 +1,40 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_hhnuy"]
+seed = 20001
+frequency = 0.2
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_j6423"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_hhnuy")
+seamless = true
+as_normal_map = true
+bump_strength = 1.5
+
+[sub_resource type="Gradient" id="Gradient_ttvmr"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_26wl4"]
+seed = 26001
+frequency = 0.26
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_sp1os"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_26wl4")
+color_ramp = SubResource("Gradient_ttvmr")
+seamless = true
+
+[resource]
+resource_name = "Areia"
+albedo_color = Color(0.7882353, 0.65882355, 0.41568628, 1)
+roughness = 0.95
+roughness_texture = SubResource("NoiseTexture2D_sp1os")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_j6423")
+uv1_scale = Vector3(0.8, 0.8, 0.8)
+uv1_triplanar = true
+uv1_world_triplanar = true

@@ -1,0 +1,45 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_j178d"]
+noise_type = 2
+seed = 4002
+frequency = 0.04
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_phqvu"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_j178d")
+seamless = true
+as_normal_map = true
+bump_strength = 3.0
+
+[sub_resource type="Gradient" id="Gradient_coygf"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_wsar4"]
+noise_type = 2
+seed = 5202
+frequency = 0.052
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_j6ny2"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_wsar4")
+color_ramp = SubResource("Gradient_coygf")
+seamless = true
+
+[resource]
+resource_name = "Runa verde"
+albedo_color = Color(0.42745098, 1, 0.6039216, 1)
+roughness = 0.4
+roughness_texture = SubResource("NoiseTexture2D_j6ny2")
+emission_enabled = true
+emission = Color(0.42745098, 1, 0.6039216, 1)
+emission_energy_multiplier = 2.5
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_phqvu")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+uv1_world_triplanar = true

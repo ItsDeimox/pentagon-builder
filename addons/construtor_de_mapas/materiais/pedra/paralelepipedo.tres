@@ -1,0 +1,42 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_mn88t"]
+noise_type = 2
+seed = 2002
+frequency = 0.02
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_dnijj"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_mn88t")
+seamless = true
+as_normal_map = true
+bump_strength = 12.0
+
+[sub_resource type="Gradient" id="Gradient_2eb6j"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_mpnp5"]
+noise_type = 2
+seed = 2602
+frequency = 0.026
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_uo44d"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_mpnp5")
+color_ramp = SubResource("Gradient_2eb6j")
+seamless = true
+
+[resource]
+resource_name = "Paralelepípedo"
+albedo_color = Color(0.41960785, 0.39607844, 0.3764706, 1)
+roughness = 0.9
+roughness_texture = SubResource("NoiseTexture2D_uo44d")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_dnijj")
+uv1_scale = Vector3(0.6, 0.6, 0.6)
+uv1_triplanar = true
+uv1_world_triplanar = true

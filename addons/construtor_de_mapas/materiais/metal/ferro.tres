@@ -1,0 +1,41 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_ek2k6"]
+seed = 5001
+frequency = 0.05
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_8kh1n"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_ek2k6")
+seamless = true
+as_normal_map = true
+bump_strength = 1.5
+
+[sub_resource type="Gradient" id="Gradient_rjbco"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_hv4gs"]
+seed = 6501
+frequency = 0.065
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_n5ru7"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_hv4gs")
+color_ramp = SubResource("Gradient_rjbco")
+seamless = true
+
+[resource]
+resource_name = "Ferro"
+albedo_color = Color(0.3647059, 0.38039216, 0.40784314, 1)
+metallic = 0.9
+roughness = 0.45
+roughness_texture = SubResource("NoiseTexture2D_n5ru7")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_8kh1n")
+uv1_scale = Vector3(0.6, 0.6, 0.6)
+uv1_triplanar = true
+uv1_world_triplanar = true

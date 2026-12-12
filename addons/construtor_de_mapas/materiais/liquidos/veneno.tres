@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://addons/construtor_de_mapas/materiais/liquido.gdshader" id="1_60gpf"]
+
+[resource]
+resource_name = "Veneno"
+render_priority = 0
+shader = ExtResource("1_60gpf")
+shader_parameter/cor = Color(0.54509807, 1, 0.2901961, 1)
+shader_parameter/cor_fundo = Color(0.11764706, 0.2509804, 0.0627451, 1)
+shader_parameter/escala = null
+shader_parameter/velocidade = 0.15
+shader_parameter/relevo = 0.7
+shader_parameter/rugosidade = 0.2
+shader_parameter/emissivo = null

@@ -1,0 +1,43 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_w4di4"]
+noise_type = 2
+seed = 1202
+frequency = 0.012
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_buc5a"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_w4di4")
+seamless = true
+as_normal_map = true
+bump_strength = 3.0
+
+[sub_resource type="Gradient" id="Gradient_3jxv7"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_utvba"]
+noise_type = 2
+seed = 1562
+frequency = 0.0156
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_r6tx4"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_utvba")
+color_ramp = SubResource("Gradient_3jxv7")
+seamless = true
+
+[resource]
+resource_name = "Chapa de metal"
+albedo_color = Color(0.47843137, 0.5019608, 0.53333336, 1)
+metallic = 0.85
+roughness = 0.5
+roughness_texture = SubResource("NoiseTexture2D_r6tx4")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_buc5a")
+uv1_scale = Vector3(0.5, 0.5, 0.5)
+uv1_triplanar = true
+uv1_world_triplanar = true

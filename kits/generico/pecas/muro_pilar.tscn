@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_1ueh4"]
+albedo_color = Color(0.49803922, 0.47843137, 0.45490196, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_jebfk"]
+material = SubResource("StandardMaterial3D_1ueh4")
+size = Vector3(0.6, 1.6, 0.6)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_lbb57"]
+albedo_color = Color(0.654902, 0.63529414, 0.60784316, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_jwik6"]
+material = SubResource("StandardMaterial3D_lbb57")
+size = Vector3(0.72, 0.14, 0.72)
+
+[sub_resource type="BoxMesh" id="BoxMesh_wbldl"]
+material = SubResource("StandardMaterial3D_lbb57")
+size = Vector3(0.36, 0.18, 0.36)
+
+[node name="MuroPilar" type="Node3D" unique_id=463074753]
+
+[node name="Corpo" type="MeshInstance3D" parent="." unique_id=755229163]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+mesh = SubResource("BoxMesh_jebfk")
+
+[node name="Capitel" type="MeshInstance3D" parent="." unique_id=1458043774]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.67, 0)
+mesh = SubResource("BoxMesh_jwik6")
+
+[node name="Ponta" type="MeshInstance3D" parent="." unique_id=568655901]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.83, 0)
+mesh = SubResource("BoxMesh_wbldl")

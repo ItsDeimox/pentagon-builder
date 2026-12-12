@@ -1,0 +1,101 @@
+{
+	"blocos": [
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b1",
+			"material": "piso",
+			"max": [
+				4.0,
+				0.0,
+				4.0
+			],
+			"min": [
+				-4.0,
+				-0.25,
+				-4.0
+			]
+		},
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b2",
+			"material": "parede",
+			"max": [
+				4.0,
+				3.0,
+				-3.75
+			],
+			"min": [
+				-4.0,
+				0.0,
+				-4.0
+			]
+		},
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b3",
+			"material": "parede",
+			"max": [
+				4.0,
+				3.0,
+				4.0
+			],
+			"min": [
+				-4.0,
+				0.0,
+				3.75
+			]
+		},
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b4",
+			"material": "parede",
+			"max": [
+				-3.75,
+				3.0,
+				3.75
+			],
+			"min": [
+				-4.0,
+				0.0,
+				-3.75
+			]
+		},
+		{
+			"forma": "caixa",
+			"giro": 0,
+			"id": "b5",
+			"material": "parede",
+			"max": [
+				4.0,
+				3.0,
+				3.75
+			],
+			"min": [
+				3.75,
+				0.0,
+				-3.75
+			]
+		},
+		{
+			"forma": "vao",
+			"giro": 0,
+			"id": "b6",
+			"material": "cinza",
+			"max": [
+				0.75,
+				2.5,
+				4.25
+			],
+			"min": [
+				-0.75,
+				0.0,
+				3.5
+			]
+		}
+	],
+	"nome": "Sala 8×8 com porta"
+}

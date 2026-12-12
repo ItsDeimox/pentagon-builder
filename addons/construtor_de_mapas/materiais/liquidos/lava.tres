@@ -1,0 +1,15 @@
+[gd_resource type="ShaderMaterial" format=3]
+
+[ext_resource type="Shader" path="res://addons/construtor_de_mapas/materiais/liquido.gdshader" id="1_41y1n"]
+
+[resource]
+resource_name = "Lava"
+render_priority = 0
+shader = ExtResource("1_41y1n")
+shader_parameter/cor = Color(1, 0.47843137, 0.12156863, 1)
+shader_parameter/cor_fundo = Color(0.22745098, 0.078431375, 0.03137255, 1)
+shader_parameter/escala = 1.4
+shader_parameter/velocidade = 0.08
+shader_parameter/relevo = 1.2
+shader_parameter/rugosidade = 0.85
+shader_parameter/emissivo = 4.0

@@ -1,0 +1,41 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_2txq0"]
+seed = 5001
+frequency = 0.05
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_rgkye"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_2txq0")
+seamless = true
+as_normal_map = true
+bump_strength = 1.2
+
+[sub_resource type="Gradient" id="Gradient_g53ct"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_gumuh"]
+seed = 6501
+frequency = 0.065
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_nirxm"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_gumuh")
+color_ramp = SubResource("Gradient_g53ct")
+seamless = true
+
+[resource]
+resource_name = "Bronze"
+albedo_color = Color(0.65882355, 0.47843137, 0.25882354, 1)
+metallic = 1.0
+roughness = 0.4
+roughness_texture = SubResource("NoiseTexture2D_nirxm")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_rgkye")
+uv1_scale = Vector3(0.6, 0.6, 0.6)
+uv1_triplanar = true
+uv1_world_triplanar = true

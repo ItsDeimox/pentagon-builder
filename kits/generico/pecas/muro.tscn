@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pjo4p"]
+albedo_color = Color(0.56078434, 0.5411765, 0.5176471, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_m2qkg"]
+material = SubResource("StandardMaterial3D_pjo4p")
+size = Vector3(2, 1.3, 0.4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ph36n"]
+albedo_color = Color(0.654902, 0.63529414, 0.60784316, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_otkkm"]
+material = SubResource("StandardMaterial3D_ph36n")
+size = Vector3(2.04, 0.12, 0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_dwy70"]
+material = SubResource("StandardMaterial3D_ph36n")
+size = Vector3(2, 0.16, 0.48)
+
+[node name="Muro" type="Node3D" unique_id=621343676]
+
+[node name="Corpo" type="MeshInstance3D" parent="." unique_id=1202660875]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.65, 0)
+mesh = SubResource("BoxMesh_m2qkg")
+
+[node name="Topo" type="MeshInstance3D" parent="." unique_id=1021371473]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.36, 0)
+mesh = SubResource("BoxMesh_otkkm")
+
+[node name="Rodape" type="MeshInstance3D" parent="." unique_id=759407483]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0)
+mesh = SubResource("BoxMesh_dwy70")

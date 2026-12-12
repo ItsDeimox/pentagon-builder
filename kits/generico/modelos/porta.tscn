@@ -1,0 +1,50 @@
+[gd_scene format=3]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_byvst"]
+albedo_color = Color(0.41960785, 0.2901961, 0.19607843, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_tw8l0"]
+material = SubResource("StandardMaterial3D_byvst")
+size = Vector3(1, 2.4, 0.12)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_86v68"]
+albedo_color = Color(0.2901961, 0.2, 0.14117648, 1)
+roughness = 0.75
+
+[sub_resource type="BoxMesh" id="BoxMesh_i1ft7"]
+material = SubResource("StandardMaterial3D_86v68")
+size = Vector3(0.7, 0.8, 0.14)
+
+[sub_resource type="BoxMesh" id="BoxMesh_53q4c"]
+material = SubResource("StandardMaterial3D_86v68")
+size = Vector3(0.7, 0.8, 0.14)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r5typ"]
+albedo_color = Color(0.78431374, 0.63529414, 0.2901961, 1)
+metallic = 0.8
+roughness = 0.75
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_ivte4"]
+material = SubResource("StandardMaterial3D_r5typ")
+top_radius = 0.04
+bottom_radius = 0.04
+height = 0.2
+
+[node name="Porta" type="Node3D" unique_id=1488106111]
+
+[node name="Folha" type="MeshInstance3D" parent="." unique_id=1655271288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.2, 0)
+mesh = SubResource("BoxMesh_tw8l0")
+
+[node name="Almofada1" type="MeshInstance3D" parent="." unique_id=1651536622]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.75, 0)
+mesh = SubResource("BoxMesh_i1ft7")
+
+[node name="Almofada2" type="MeshInstance3D" parent="." unique_id=1281216342]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0)
+mesh = SubResource("BoxMesh_53q4c")
+
+[node name="Macaneta" type="MeshInstance3D" parent="." unique_id=1262425049]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.38, 1.1, 0)
+mesh = SubResource("CylinderMesh_ivte4")

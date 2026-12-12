@@ -1,0 +1,42 @@
+[gd_resource type="StandardMaterial3D" format=3]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_8deqv"]
+noise_type = 2
+seed = 3002
+frequency = 0.03
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_x653o"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_8deqv")
+seamless = true
+as_normal_map = true
+bump_strength = 5.0
+
+[sub_resource type="Gradient" id="Gradient_8mksw"]
+colors = PackedColorArray(0.75, 0.75, 0.75, 1, 1, 1, 1, 1)
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_nn7go"]
+noise_type = 2
+seed = 3902
+frequency = 0.039
+fractal_octaves = 4
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_y1w6y"]
+width = 256
+height = 256
+noise = SubResource("FastNoiseLite_nn7go")
+color_ramp = SubResource("Gradient_8mksw")
+seamless = true
+
+[resource]
+resource_name = "Tábuas"
+albedo_color = Color(0.627451, 0.4392157, 0.24705882, 1)
+roughness = 0.85
+roughness_texture = SubResource("NoiseTexture2D_y1w6y")
+normal_enabled = true
+normal_texture = SubResource("NoiseTexture2D_x653o")
+uv1_scale = Vector3(0.2, 0.8, 0.8)
+uv1_triplanar = true
+uv1_world_triplanar = true
